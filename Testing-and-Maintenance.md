@@ -2,6 +2,7 @@ Here are the information related with the Testing and Maintenance about our proj
 
 In the web of the company we can see the different documents related with this tasks.
 Our testing plan about the most important classes of the project, there we can see the different parameters involved in this task like in the theoretical part, this document is named Testing Plan.
+
 The pdf report with all the cases that we do with evidences about the operation of the Testing part and examples of the code.
 
 For cover the part of the Maintenance we do a pdf report explaining all the changes in the code that we do for solving the different errors and bugs that we find.
